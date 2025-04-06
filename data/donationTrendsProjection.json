@@ -1,0 +1,104 @@
+[
+  {
+    "current": [
+      {
+        "quarter": "Q1 24",
+        "state": "current",
+        "actual": 100,
+        "goal": 120,
+        "projection": null,
+        "campaignNotes": "Baseline performance after initial launch"
+      },
+      {
+        "quarter": "Q2 24",
+        "state": "current",
+        "actual": 135,
+        "goal": 140,
+        "projection": null,
+        "campaignNotes": "Customers loved your Buy 1 Give 1 campaign"
+      },
+      {
+        "quarter": "Q3 24",
+        "state": "current",
+        "actual": 150,
+        "goal": 120,
+        "projection": null,
+        "campaignNotes": "Back-to-school push increased giving"
+      },
+      {
+        "quarter": "Q4 24",
+        "state": "current",
+        "actual": 297,
+        "goal": 212,
+        "projection": null,
+        "campaignNotes": "Holiday season boosts meal donations"
+      },
+      {
+        "quarter": "Q1 25",
+        "state": "current",
+        "actual": 210,
+        "goal": 190,
+        "projection": null,
+        "campaignNotes": "Steady support from recurring donors"
+      },
+      {
+        "quarter": "Q2 25",
+        "state": "current",
+        "actual": 240,
+        "goal": 200,
+        "projection": null,
+        "campaignNotes": "High engagement from new social campaign"
+      },
+      {
+        "quarter": "Q3 25",
+        "state": "future",
+        "actual": 300,
+        "goal": 290,
+        "projection": 280,
+        "campaignNotes": ""
+      },
+      {
+        "quarter": "Q4 25",
+        "state": "future",
+        "actual": 320,
+        "goal": 300,
+        "projection": 300,
+        "campaignNotes": ""
+      }
+    ],
+    "projected": [
+      {
+        "quarter": "Q1 23",
+        "state": "historical",
+        "actual": 80,
+        "goal": 100,
+        "projection": null,
+        "campaignNotes": "Initial campaign launch"
+      },
+      {
+        "quarter": "Q2 23",
+        "state": "historical",
+        "actual": 90,
+        "goal": 110,
+        "projection": null,
+        "campaignNotes": "Increased marketing efforts"
+      },
+      {
+        "quarter": "Q3 23",
+        "state": "historical",
+        "actual": 110,
+        "goal": 120,
+        "projection": null,
+        "campaignNotes": "Partnership with local charities"
+      },
+      {
+        "quarter": "Q4 23",
+        "state": "historical",
+        "actual": 150,
+        "goal": 150,
+        "projection": null,
+        "campaignNotes": "Year-end giving season"
+      }
+    ]
+  }
+]

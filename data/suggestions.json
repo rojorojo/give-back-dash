@@ -1,0 +1,23 @@
+[
+  {
+    "id": "stretch-goal",
+    "title": "Set a stretch goal",
+    "description": "You're just 40 meals away from your quarterly goal. Set a stretch goal to keep the momentum going!",
+    "cta": "Set new goal",
+    "icon": "wheat"
+  },
+  {
+    "id": "recurring-donations",
+    "title": "Start recurring donations",
+    "description": "Make an even greater impact with automatic recurring donations. It's easy to set up and flexible to manage.",
+    "cta": "Start donating",
+    "icon": "graduation-cap"
+  },
+  {
+    "id": "sponsor-youth-team",
+    "title": "Sponsor a youth team",
+    "description": "Help fund a local youth sports team and build stronger ties in your community.",
+    "cta": "View teams",
+    "icon": "volleyball"
+  }
+]

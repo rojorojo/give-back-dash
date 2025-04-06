@@ -1,0 +1,44 @@
+[
+  {
+    "id": "giving-summary",
+    "title": "Giving this quarter",
+    "summary": "You’ve donated 200 meals toward your goal of 240 meals.",
+    "reminder": "You're just 40 meals away from your goal. Can you hit it before the end of the month?",
+    "cta": {
+      "label": "Add goal",
+      "action": "add-goal"
+    },
+    "icon": "donation-box",
+    "timestamp": "2025-04-01T10:00:00Z",
+    "goal": 240,
+    "current": 200
+  },
+  {
+    "id": "remind-team",
+    "title": "Remind your team",
+    "summary": "Many of your team members haven’t logged their volunteer hours this quarter.",
+    "reminder": "Send a quick reminder to help finish strong.",
+    "cta": {
+      "label": "Send reminder",
+      "action": "remind-team"
+    },
+    "icon": "megaphone",
+    "timestamp": "2025-04-01T10:00:00Z",
+    "goal": null,
+    "current": null
+  },
+  {
+    "id": "support-schools",
+    "title": "Support local schools",
+    "summary": "Booker T. Washington and Lincoln Elementary are still looking for help with school supplies.",
+    "reminder": "Donate directly or share this opportunity with your customers.",
+    "cta": {
+      "label": "Support schools",
+      "action": "support-schools"
+    },
+    "icon": "school",
+    "timestamp": "2025-04-01T10:00:00Z",
+    "goal": null,
+    "current": null
+  }
+]

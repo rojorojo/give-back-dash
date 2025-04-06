@@ -1,0 +1,14 @@
+[
+  { "label": "Home", "icon": "home" },
+  { "label": "Invoices", "icon": "receipt" },
+  { "label": "Estimates", "icon": "file" },
+  { "label": "Contracts", "icon": "pencil" },
+  { "label": "Appointments", "icon": "calendar" },
+  { "label": "Give Back", "icon": "heart-hands" },
+  { "label": "Projects", "icon": "folder" },
+  { "label": "Reports", "icon": "chart-column-big" },
+  { "label": "Banking", "icon": "landmark" },
+  { "label": "Payments", "icon": "credit-card" },
+  { "label": "Settings", "icon": "settings" },
+  { "label": "More tools", "icon": "more-horizontal" }
+]

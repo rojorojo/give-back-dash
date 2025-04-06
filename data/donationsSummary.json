@@ -1,0 +1,44 @@
+[
+  {
+    "id": "meals-donated",
+    "label": "Meals donated",
+    "value": 200,
+    "icon": "wheat",
+    "insight": "So far this quarter. 40 away from your goal. Set a new goal for next quarter."
+  },
+  {
+    "id": "teams-sponsored",
+    "label": "Teams sponsored",
+    "value": 4,
+    "icon": "volleyball",
+    "insight": "You’re a local hero—4 teams sponsored this quarter! Boost visibility by sharing a shoutout from one of the teams."
+  },
+  {
+    "id": "volunteer-hours",
+    "label": "Volunteer hours",
+    "value": 2,
+    "icon": "shield-check",
+    "insight": "Low volunteer hours logged this quarter. Consider organizing a quick team volunteer day—small efforts go a long way."
+  },
+  {
+    "id": "local-events",
+    "label": "Local events",
+    "value": 2,
+    "icon": "map-pin",
+    "insight": "You supported 2 events this quarter! Want to host or co-sponsor a community night to deepen your roots?"
+  },
+  {
+    "id": "employee-volunteering",
+    "label": "Employee volunteering",
+    "value": 1,
+    "icon": "badge-check",
+    "insight": "Low employee volunteering yet this quarter. Recognize team efforts by tracking hours and sharing impact internally."
+  },
+  {
+    "id": "school-programs",
+    "label": "School programs",
+    "value": 4,
+    "icon": "graduation-cap",
+    "insight": "You helped 4 schools this quarter—awesome! Consider recurring support to help build deeper partnerships."
+  }
+]

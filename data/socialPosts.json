@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "title": "Social post #1",
+    "content": "At Cluck'em Up, we have donated over 200 meals through our Buy 1 Give 1 program. Good food tastes even better when it gives back.",
+    "image": "/posts/cluck-bucket.png",
+    "altText": "Cluck'em Up Buy 1 Give 1 meal donation graphic"
+  },
+  {
+    "id": "2",
+    "title": "Social post #2",
+    "content": "We are proud to sponsor the back-to-school drive by donating supplies to Booker T. Washington and Lincoln elementary school this year!",
+    "image": "/posts/cluck-combo.png",
+    "altText": "Graphic showing school supplies with Cluck'em Up logo"
+  }
+]

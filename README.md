@@ -16,21 +16,44 @@ bun dev
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+# Give Back Dashboard
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+A single-page React dashboard built with Next.js 15 and Tailwind CSS v4. This dashboard helps small business owners track their community giving impact—such as meals donated, volunteer hours, and social sharing—and identify new opportunities to get involved.
 
-## Learn More
+## 🚀 Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- Next.js 15 (App Router)
+- React 18
+- Tailwind CSS v4
+- ShadCN UI
+- Radix UI
+- Recharts
+- Zustand
+- TypeScript
+- Mock data (JSON files)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📦 Setup
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Clone the repository
+2. Install dependencies
+3. Run the development server
 
-## Deploy on Vercel
+## 🧱 Project Structure
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- `app/` – Next.js app with routes and components
+- `data/` – JSON mock data
+- `lib/` – Zustand stores and utility logic
+- `styles/` – Tailwind global styles
+- `public/` – Static assets
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎯 Key Features
+
+- Track progress toward community goals
+- Visualize giving activity over time
+- Suggest actions to increase impact
+- Share impact stories via social cards
+- Built as a single dashboard view
+
+## 🤝 Contributing
+
+This project is built for AI-assisted development. All components follow clear separation of concerns, and documentation is provided to scaffold work efficiently using Copilot or similar tools.
